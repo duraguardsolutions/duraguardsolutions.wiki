@@ -1,6 +1,6 @@
 _**Securing the right food processing protective coating from a reputable American food safe coating provider is essential for safety, compliance, and long-term savings. Choose wisely and invest in protection that pays dividends for years to come.**_
 
-<img width="1537" height="1309" alt="IMG_0017" src="https://github.com/user-attachments/assets/6544c3b3-4906-404f-aed8-1fdb37c352d3" />
+<img width="800" height="681" alt="IMG_0017s" src="https://github.com/user-attachments/assets/392fbab1-4cc0-4c34-a279-d7855425af03" />
 
 Food safety is not just a compliance checkbox; it is the backbone of public trust and your business reputation. Ever considered what actually protects your facility’s surfaces and equipment from contamination? The answer lies with a trusted **[American Food Safe Coating Provider](https://www.duraguardsolutions.com/industrial-floor-coating-contractor-wisconsin/food-processing-flooring/)** offering specialized solutions like food processing protective coating systems.
 
