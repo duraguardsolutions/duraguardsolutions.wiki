@@ -1,6 +1,6 @@
 _**Choosing the right American food safe coating provider is vital for food safety, compliance, and operational efficiency. Advanced food processing protective coatings reduce contamination risks and help facilities easily meet regulatory standards.**_
 
-<img width="2049" height="1537" alt="IMG_0013-1" src="https://github.com/user-attachments/assets/926ece48-7c6a-4474-89a7-f2e82080f786" />
+<img width="800" height="600" alt="IMG_0013-1" src="https://github.com/user-attachments/assets/4ebffb28-2eda-43b0-aa8d-e49202697a2f" />
 
 Food safety is not about luck. It's about science, standards, and the pivotal choice of an **[American Food Safe Coating Provider](https://www.duraguardsolutions.com/industrial-floor-coating-contractor-wisconsin/food-processing-flooring/)**. That’s a bold statement, yet it’s often overlooked by facilities that pour resources into cutting-edge equipment but neglect the invisible backbone: coatings. The difference between passing and failing a regulatory inspection can hinge on the expertise and technology behind your food processing protective coating.
 
@@ -46,7 +46,7 @@ A leading American food safe coating provider offers site assessments, technical
 
 **Comparison Table: Food-Grade vs. Industrial Coatings**
 
-<img width="1094" height="441" alt="Screenshot 2026-09-23 153135" src="https://github.com/user-attachments/assets/fad9d222-a6c0-4734-b7f4-177c75f4f1e3" />
+<img width="700" height="281" alt="Screenshot 2026-09-23 153135" src="https://github.com/user-attachments/assets/a4ec1f7b-f670-4e8c-8883-063d158e365e" />
 
 **Choosing the Right Food Safe Coating: Practical Checklist**
 
